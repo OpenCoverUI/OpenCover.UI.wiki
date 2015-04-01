@@ -12,6 +12,6 @@ Official releases will be pushed to the [Visual Studio Gallery](https://visualst
 
 The latest builds can be pulled via [AppVeyor](https://ci.appveyor.com/project/sawilde/opencover-ui)
 
-Release notes of the different versions can be found at the [Release Notes](../Release-Notes) page.
+Release notes of the different versions can be found at the [Release Notes](Release-Notes) page.
 
  

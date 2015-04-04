@@ -23,6 +23,7 @@ Glyphs:
 ![image](https://cloud.githubusercontent.com/assets/500376/6992512/d03ab578-dad3-11e4-96f9-1da0bf8e01db.png)
 
 The existing option to color the line was improved to use much more readable colors.
+![image](https://cloud.githubusercontent.com/assets/500376/6993385/b4e04f44-daf2-11e4-9075-78425e1260f8.png)
 
 You can choose your favourite visualization with the new option selector within the results window:
 

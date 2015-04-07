@@ -32,4 +32,5 @@ You can choose your favourite visualization with the new option selector within 
 
 ### New settings page:
 Configurable paths to OpenCover and NUnit
+![image](https://cloud.githubusercontent.com/assets/500376/6993388/e141c3e2-daf2-11e4-8049-1a2118f54efc.png)
 #### Minor bugfixes

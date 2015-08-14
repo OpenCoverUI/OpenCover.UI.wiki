@@ -1,3 +1,14 @@
+## Version 0.8.1
+
+Changes made in this release:
+
+- VS2015 support (#85)
+- Allow showing uncovered classes in Coverage Results window (#92)
+- Added better guidance for tools selection (#86)
+- Optimization for NUnit test discovery (#81)
+- FIX: compatibility issue with coverage results from latest OpenCover release (#82)
+- FIX: error message when using CoverageExplorer when no tests are included in the opened solution (#75)
+
 ## Version 0.8
 
 ### VB.NET support
